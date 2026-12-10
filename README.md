@@ -15,7 +15,7 @@ A machine learning project that predicts whether a Steam game will be a high-val
 With tens of thousands of releases on Steam, identifying games that deliver strong value for their price is difficult. Using a dataset of over 150,000 Steam games (cleaned down to **72,910** games after removing missing review data, non-game software tags, and translating foreign genre labels), we formulate a binary classification task:
 
 * **Player Value:**
-  $$\text{player\_value} = \frac{\ln(1 + \text{median\_playtime\_forever} / 60)}{\text{price}}$$
+  player value = (ln(1 + median playtime forever)/60) / game price
 * **Success Target (`1` = Success, `0` = Not Successful):**
   A game is labeled `1` if its `player_value` $\ge$ the dataset median **and** its `positive_ratio` $\ge 0.72$.
 
